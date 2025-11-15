@@ -4,7 +4,7 @@
 XiterZ Engine Optimizer is a powerful Windows performance optimization tool designed to maximize gaming performance and system responsiveness. This comprehensive batch-based optimizer provides granular control over system tweaks, allowing users to customize their optimization experience based on their specific needs and hardware configuration.
 
 <p align="center">
-<img src="https://via.placeholder.com/750x400/1a1a1a/ffffff?text=XiterZ+Engine+Optimizer+Preview" width="750" alt="XiterZ Engine Optimizer Preview">
+<img src="https://image2url.com/images/1763226275250-e5a08bd7-4551-4430-9330-0d5addb96f8e.png">
 </p>
 
 ## ⚠️ Disclaimer
