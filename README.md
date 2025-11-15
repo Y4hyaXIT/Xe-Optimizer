@@ -83,7 +83,7 @@ XiterZ Engine Optimizer is a powerful Windows performance optimization tool desi
 ### 💬 Join Our Community
 Have questions? Want to share your results? Join our Discord community for support and discussions:
 
-**[Join XiterZ Optimization Hub](https://discord.gg/your-invite-link)**
+**[Join XiterZ Engine Hub](https://discord.gg/5djCCKgz)**
 
 ### 🐛 Reporting Issues
 Found a bug or have a suggestion? Please open an issue on GitHub with:
@@ -118,4 +118,4 @@ This Optimizer is Powered by XiterZ Engine <3 (dont remove credits if you used t
 
 
 
-**🎮 Game On with XiterZ Engine!** 🚀
+**🎮 Change Your PC with XiterZ Engine!** 🚀
